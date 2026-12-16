@@ -525,6 +525,7 @@ async function showLibrary() {
     h('div', {}, h('h1', {}, '프레드릭 제임슨 · 네 권의 서재'), h('p', {}, '한국어 번역 4권과 원전 PDF 4권. 『리얼리즘의 이율배반』 완성본: 서론·제1부·제2부·색인 수록.')),
     h('button', { class: 'lib-search', onclick: () => openSearch() }, icon('search'), '번역서에서 찾기', h('kbd', {}, '/'))));
   const shelf = h('div', { class: 'shelf' });
+  lib.append(h('p', {}, h('a', {href:'parallel/'}, '원문·번역 개인 대조 파일 4권 — 토큰 없이 읽고 수정하기 →')));
   for (const b of [byId.vd, byId.hv, byId.rc, byId.ar]) {
     const col = `var(--${b.id})`;
     const cover = h(b.ready ? 'button' : 'div', { class: 'cover' + (b.ready ? '' : ' pending'), style: `--bc:${col}`, onclick: b.ready ? () => { location.hash = b.id; } : null, 'aria-label': b.ready ? `${b.ko} 읽기` : null },

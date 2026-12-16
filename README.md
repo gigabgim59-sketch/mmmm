@@ -2,6 +2,10 @@
 
 ## 읽으면서 번역 교정
 
+[원문·번역 개인 대조 파일 4권](https://gigabgim59-sketch.github.io/mmmm/parallel/)은 토큰 없이 개인 번역문을 고치고 수정본 HTML 파일로 저장하는 별도 방식입니다. 기존 문단 연결과 OCR 재연결의 불확실성을 표시한 작업본이며, 『변증법의 원자가』는 기존 부분 번역 범위입니다.
+
+독립 파일 검증은 `python tests/test_parallel.py`로 실행합니다. 외부 요청 없이 읽기, 개인 편집·메모, 수정본 HTML 저장, 다른 브라우저에서 수정 복원과 모바일 폭을 확인합니다. 대조 범위는 [parallel/REVIEW_STATUS.md](parallel/REVIEW_STATUS.md)에 기록했습니다.
+
 [번역 교정 사용법과 개선 방향](https://gigabgim59-sketch.github.io/mmmm/help.html)에서 편집·검토·공개 반영, 토큰 발급, 백업과 문제 해결을 확인할 수 있습니다.
 
 메인 서재에서 책을 열고 **번역 편집**을 누릅니다.
