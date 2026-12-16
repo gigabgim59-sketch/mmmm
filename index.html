@@ -353,6 +353,8 @@ figure.square details img { margin-top: .5em; border: 1px solid var(--rule); bac
 <div class="overlay" id="ov"></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+<link rel="stylesheet" href="editor.css">
+<script src="editor.js"></script>
 <script>
 (() => {
 'use strict';
@@ -399,7 +401,7 @@ async function loadBook(id) {
   if (!cache[id]) {
     cache[id] = window.__DATA__?.books?.[id] || await (await fetch(`books/${id}.json`)).json();
     const b = cache[id]; b.blockIndex = {}; let total = 0;
-    b.chapters.forEach((c, ci) => { c.chars = 0; c.blocks.forEach((bl, bi) => { bl.ci = ci; bl.bi = bi; bl.text = plain(bl.html); c.chars += bl.text.length; b.blockIndex[bl.id] = bl; }); c.start = total; total += c.chars; });
+    b.chapters.forEach((c, ci) => { c.chars = 0; c.blocks.forEach((bl, bi) => { bl.ci = ci; bl.bi = bi; bl.html = E.effective(id, bl); bl.text = plain(bl.html); c.chars += bl.text.length; b.blockIndex[bl.id] = bl; }); c.start = total; total += c.chars; });
     b.total = total;
   }
   return cache[id];
@@ -472,6 +474,7 @@ const P = {
 /* ====================================================================== state & routing */
 const S = { view: 'lib', book: null, ci: 0, parallel: false };
 function route() {
+  if (!E.leave()) return;
   const id = (location.hash || '').slice(1);
   if (byId[id]?.ready) openBook(id); else showLibrary();
 }
@@ -599,6 +602,7 @@ function toggleToc(force) {
 }
 
 function renderChapter(ci, focusBlock) {
+  if (!E.leave()) return;
   const bk = cache[S.book]; const c = bk.chapters[ci]; S.ci = ci;
   $$('#toc button').forEach(b => b.setAttribute('aria-current', String(+b.dataset.ci === ci)));
   $('#bar-ch').textContent = c.label ? `${c.label} ${c.title}` : c.title;
@@ -631,6 +635,7 @@ function renderChapter(ci, focusBlock) {
   nav.append(nx ? h('button', { class: 'nx', onclick: () => renderChapter(ci + 1) }, h('small', {}, '다음 장 →'), h('span', {}, `${nx.label} ${nx.title}`)) : h('span'));
   page.append(nav);
   page.append(h('aside', { class: 'side', id: 'side', 'aria-hidden': 'true' }));
+  E.decorate();
   paintMarks();
   layoutSide();
   if (focusBlock) {
@@ -755,7 +760,14 @@ function paintMarks() {
     const el = document.getElementById(m.block); if (!el) continue;
     let pos = 0, part = 0;
     for (const t of textNodes(el)) {
-      const a = Math.max(m.s - pos, 0), b = Math.min(m.e - pos, t.length);
+      const fullText = textNodes(el).map(n => n.data).join('');
+      let start = m.s, end = m.e;
+      if (fullText.slice(start, end).trim() !== m.quote) {
+        const found = fullText.indexOf(m.quote);
+        if (found < 0 || fullText.indexOf(m.quote, found + 1) >= 0) continue;
+        start = found; end = found + m.quote.length;
+      }
+      const a = Math.max(start - pos, 0), b = Math.min(end - pos, t.length);
       pos += t.length;
       if (b <= a) continue;
       const r = document.createRange(); r.setStart(t, a); r.setEnd(t, b);
@@ -770,7 +782,7 @@ P.listeners.add(() => { if (S.view === 'read') paintMarks(); });
 let selTimer;
 document.addEventListener('selectionchange', () => { clearTimeout(selTimer); selTimer = setTimeout(onSelection, 220); });
 function onSelection() {
-  if (S.view !== 'read') return;
+  if (S.view !== 'read' || E.isTyping()) return;
   const sel = getSelection();
   if (!sel.rangeCount || sel.isCollapsed) { $('.pop.selbar')?.remove(); return; }
   const r = sel.getRangeAt(0);
@@ -1074,8 +1086,36 @@ async function openPdf(bookId, printed) {
 
 /* ====================================================================== boot */
 P.listeners.add(() => { if (S.view === 'lib' && !$('.panel')) showLibrary._d || (showLibrary._d = setTimeout(() => { showLibrary._d = null; if (S.view === 'lib') showLibrary(); }, 300)); });
-P.init();
-route();
+const E = window.createTranslationEditor({
+  book: () => S.book,
+  block: (book, id) => {
+    const b = cache[book] || window.__DATA__.books[book];
+    return b?.blockIndex?.[id] || b?.chapters.flatMap(c => c.blocks).find(x => x.id === id);
+  },
+  title: book => byId[book]?.ko || book,
+  toast,
+  pdf: openPdf,
+  goto: goTo,
+  async source(book, bl) {
+    if (!bl.o?.s || bl.o.c === 'l') return {text:'이 문단에 연결된 원문이 없습니다. 원전 PDF로 확인하세요.'};
+    const o = await loadOrig(book);
+    const ci = bl.ci ?? window.__DATA__.books[book].chapters.findIndex(c => c.blocks.some(x => x.id === bl.id));
+    const text = o.chapters[ci].s.slice(...bl.o.s).map(x => x.t).join('\n\n');
+    return {text, warning: bl.o.mode === 'page-ocr' ? '이 문단의 정확한 대응 원문이 아닌 해당 쪽 전체 OCR입니다. 원전 PDF도 확인하세요.' : bl.o.c === 'm' || bl.o.shared ? '원문 구간이 대략 연결되었거나 여러 문단이 공유합니다.' : ''};
+  },
+  refresh() {
+    const anchor = S.view === 'read' ? topBlock() : null;
+    for (const [id, bk] of Object.entries(cache)) {
+      let total = 0;
+      bk.chapters.forEach(c => { c.start = total; c.chars = 0; c.blocks.forEach(bl => {bl.html=E.effective(id,bl);bl.text=plain(bl.html);c.chars+=bl.text.length;}); total+=c.chars; }); bk.total=total;
+    }
+    if (S.view === 'read') { $('#translation-tools')?.remove(); renderChapter(S.ci, anchor); }
+    else { $('#translation-tools')?.remove(); E.decorate(); }
+  }
+});
+E.init().then(() => { P.init(); route(); }).catch(error => {
+  $('#app').replaceChildren(h('p', {}, error.message), h('button', {onclick:()=>location.reload()}, '다시 불러오기'));
+});
 })();
 </script>
 
