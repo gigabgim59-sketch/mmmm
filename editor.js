@@ -49,7 +49,8 @@ window.createTranslationEditor = function (api) {
     const edit = button(enabled ? '편집 종료' : '번역 편집', () => {
       if (!leave()) return; enabled = !enabled; refresh();
     }); edit.textContent = enabled ? '편집 종료' : '번역 편집'; edit.setAttribute('aria-pressed', String(enabled));
-    box.append(edit, button('수정 목록 (' + Object.keys(drafts).length + ')', review)); bar.append(box);
+    const help = el('a', '사용법'); help.href = 'help.html'; help.target = '_blank'; help.rel = 'noopener';
+    box.append(edit, button('수정 목록 (' + Object.keys(drafts).length + ')', review), help); bar.append(box);
   }
   function decorate() {
     toolbar(); document.body.classList.toggle('translation-editing', enabled);

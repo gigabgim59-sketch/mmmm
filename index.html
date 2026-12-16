@@ -486,6 +486,7 @@ function topBar(kind) {
   const inn = h('div', { class: 'bar-in' });
   if (kind === 'lib') {
     inn.append(h('div', { class: 'title' }, h('span', { class: 'home-mark' }, 'Jameson · 번역 서재')));
+    inn.append(h('a', {class:'tb', href:'help.html', target:'_blank', rel:'noopener'}, '사용법'));
     inn.append(tb('search', '검색', () => openSearch(), 'btn-search'), tb('note', '메모', () => openMemos(), 'btn-memo'), tb('aa', '보기', (e) => openAa(e.currentTarget), 'btn-aa'));
   } else {
     const b = byId[S.book];
