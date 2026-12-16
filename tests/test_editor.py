@@ -26,6 +26,8 @@ with sync_playwright() as p:
     field.evaluate('(n)=>n.prepend(document.createTextNode("교정시험 "))')
     page.get_by_role('button',name='원문과 함께 교정',exact=True).click()
     page.locator('.translation-source h4').wait_for()
+    bounds=page.evaluate('''() => Object.fromEntries(['#stage','#page','.translation-panel'].map(s=>{const n=document.querySelector(s),r=n.getBoundingClientRect();return [s,{left:r.left,right:r.right,width:r.width,margin:getComputedStyle(n).marginRight}]}))''')
+    assert bounds['#page']['right'] <= bounds['.translation-panel']['left'],bounds
     assert page.locator('.translation-field').inner_text().startswith('교정시험')
     page.get_by_role('button',name='임시 저장',exact=True).click()
     assert page.locator('#'+block_id).inner_text().startswith('교정시험')
