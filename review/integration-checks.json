@@ -1,0 +1,23 @@
+{
+  "baseline": "352f7000c87b990062edc824a5ea1bdbb312221b",
+  "tests": {
+    "existingEditor": "passed",
+    "offlineFourBooks": "passed",
+    "reviewIntegration": "passed"
+  },
+  "preserved": [
+    "orig/*.pdf",
+    "pdf/*.pdf",
+    "editor.js",
+    "editor.css",
+    "translation-edits.json"
+  ],
+  "publicEditPreserved": "hv/hv-new-1-1",
+  "reviewRevision": "r4",
+  "canonicalUnits": {
+    "rc": 691,
+    "hv": 339,
+    "vd": 1376,
+    "ar": 1161
+  }
+}

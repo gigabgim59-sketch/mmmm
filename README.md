@@ -1,5 +1,13 @@
 # 프레드릭 제임슨 · 네 권의 서재
 
+## 검토·수정본 r4 통합
+
+[검토 범위·읽기 경로](https://gigabgim59-sketch.github.io/mmmm/review/)에서 네 권의 최신 상태를 확인할 수 있습니다. 검토·수정85개 위치를 메인 서재와 독립 HTML에 반영했고, 기존 공개 교정도 보존했습니다. AR의1159개 본문·주석·색인과 복원 헌사, HV의 복원 색인, VD의 제공 선별10장 범위를 구별합니다. **A4·A5 PDF는 수정 전 판본**입니다.
+
+웹 메인·병렬 페이지는 같은 공개 교정을 읽습니다. 개인 편집·메모의 저장 키는 유지하며, 개인 수정이 있는 문단의 공개 기준본이 바뀌면 알립니다. 내려받은 개인 HTML은 오프라인에서도 수정문·메모를 담습니다. 독립 HTML은 이번 검토판의 고정본입니다.
+
+`python tools/sync_parallel.py`로 내장 본문·공개 교정에서 개인 대조 HTML·Markdown ZIP을 다시 생성할 수 있습니다. 검증은 `python tests/test_editor.py`, `python tests/test_parallel.py`, `python tests/test_review_integration.py`입니다.
+
 ## 읽으면서 번역 교정
 
 [원문·번역 개인 대조 파일 4권](https://gigabgim59-sketch.github.io/mmmm/parallel/)은 토큰 없이 개인 번역문을 고치고 수정본 HTML 파일로 저장하는 별도 방식입니다. 기존 문단 연결과 OCR 재연결의 불확실성을 표시한 작업본이며, 『변증법의 원자가』는 기존 부분 번역 범위입니다.

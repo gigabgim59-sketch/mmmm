@@ -1,0 +1,4 @@
+interface:
+  display_name: "학술서 전체 번역 검토"
+  short_description: "번역 전권의 원문 대응과 논증·용어·주석을 검토하고 수정 의뢰를 연계합니다"
+  default_prompt: "$review-humanities-translation을 사용해 제공한 번역 MD·HTML 전체를 기준 원문과 대조 검토하고 실제 확인 범위와 근거를 기록해 주세요."
