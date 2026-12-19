@@ -1,0 +1,240 @@
+{
+  "revision": "r4-pdf1",
+  "translationRevision": "r4",
+  "date": "2026-12-20",
+  "translationBaselineCommit": "5574a20cb9051dfd46e581b26afbc6b8b2ede835",
+  "publicEditsSha256": "072adbcef789e4f932e732256e051e92fe54fd64691cb2dd02305030bc823bf0",
+  "scope": "VD is the provided selected10 chapters, not all19 original chapters",
+  "visualReview": "representative title/body/notes/final pages of all8 PDFs and all5 diagrams in A5 inspected; no observed clipping or missing lines",
+  "checks": "text of all public body/note units, positioned figure labels, page size, links, outlines, embedded font programs or Type3 glyph streams, page bounds, empty pages",
+  "outputs": [
+    {
+      "file": "pdf/rc-ko-a4.pdf",
+      "sha256": "192a45e3cb5163b2d82ee8f5d3fd731f253693cea22cfdf07224218bc7e5ccb2",
+      "bytes": 1608061,
+      "book": "rc",
+      "format": "a4",
+      "pages": 116,
+      "dimensionsPt": [
+        595.9199829101562,
+        842.8800048828125
+      ],
+      "checkedUnits": 691,
+      "missingUnits": [],
+      "links": 112,
+      "internalLinks": 111,
+      "brokenInternalLinks": 0,
+      "outlineEntries": 12,
+      "blankPages": [],
+      "outOfPageSpans": [],
+      "unembeddedFonts": [],
+      "selfContainedType3Fonts": 0,
+      "replacementCharacters": 0,
+      "figurePages": [
+        3
+      ]
+    },
+    {
+      "file": "pdf/rc-ko-a5.pdf",
+      "sha256": "e5a37c6cd428a771e519bbf528d6a30a3ce75ef11dff98a1d87540269949b201",
+      "bytes": 1652670,
+      "book": "rc",
+      "format": "a5",
+      "pages": 183,
+      "dimensionsPt": [
+        420.0,
+        595.9199829101562
+      ],
+      "checkedUnits": 691,
+      "missingUnits": [],
+      "links": 112,
+      "internalLinks": 111,
+      "brokenInternalLinks": 0,
+      "outlineEntries": 12,
+      "blankPages": [],
+      "outOfPageSpans": [],
+      "unembeddedFonts": [],
+      "selfContainedType3Fonts": 0,
+      "replacementCharacters": 0,
+      "figurePages": [
+        3
+      ]
+    },
+    {
+      "file": "pdf/hv-ko-a4.pdf",
+      "sha256": "26d8b047bc0960f0e5ad10cae39ac3baa72e2c27bdb5ca7fadf94ef777e226a0",
+      "bytes": 1393010,
+      "book": "hv",
+      "format": "a4",
+      "pages": 101,
+      "dimensionsPt": [
+        595.9199829101562,
+        842.8800048828125
+      ],
+      "checkedUnits": 339,
+      "missingUnits": [],
+      "links": 59,
+      "internalLinks": 58,
+      "brokenInternalLinks": 0,
+      "outlineEntries": 17,
+      "blankPages": [],
+      "outOfPageSpans": [],
+      "unembeddedFonts": [],
+      "selfContainedType3Fonts": 0,
+      "replacementCharacters": 0,
+      "figurePages": [
+        3,
+        76,
+        80,
+        81
+      ]
+    },
+    {
+      "file": "pdf/hv-ko-a5.pdf",
+      "sha256": "6d928f4b18f956fb9434ef131d3f06f958deeecb6547331cb9959d16f6d125b1",
+      "bytes": 1438601,
+      "book": "hv",
+      "format": "a5",
+      "pages": 162,
+      "dimensionsPt": [
+        420.0,
+        595.9199829101562
+      ],
+      "checkedUnits": 339,
+      "missingUnits": [],
+      "links": 59,
+      "internalLinks": 58,
+      "brokenInternalLinks": 0,
+      "outlineEntries": 17,
+      "blankPages": [],
+      "outOfPageSpans": [],
+      "unembeddedFonts": [],
+      "selfContainedType3Fonts": 0,
+      "replacementCharacters": 0,
+      "figurePages": [
+        3,
+        4,
+        123,
+        130,
+        132
+      ]
+    },
+    {
+      "file": "pdf/vd-ko-a4.pdf",
+      "sha256": "24b011829747191bc2609949aa7ebb3e5c472994475d491d8101689c8f4962f9",
+      "bytes": 4419737,
+      "book": "vd",
+      "format": "a4",
+      "pages": 321,
+      "dimensionsPt": [
+        595.9199829101562,
+        842.8800048828125
+      ],
+      "checkedUnits": 1376,
+      "missingUnits": [],
+      "links": 301,
+      "internalLinks": 300,
+      "brokenInternalLinks": 0,
+      "outlineEntries": 94,
+      "blankPages": [],
+      "outOfPageSpans": [],
+      "unembeddedFonts": [],
+      "selfContainedType3Fonts": 0,
+      "replacementCharacters": 0,
+      "figurePages": [
+        3
+      ]
+    },
+    {
+      "file": "pdf/vd-ko-a5.pdf",
+      "sha256": "91d441893a6c10952f379aef1448da9ec1defc013c3092d59e12c9cefb6a3a94",
+      "bytes": 4561212,
+      "book": "vd",
+      "format": "a5",
+      "pages": 529,
+      "dimensionsPt": [
+        420.0,
+        595.9199829101562
+      ],
+      "checkedUnits": 1376,
+      "missingUnits": [],
+      "links": 301,
+      "internalLinks": 300,
+      "brokenInternalLinks": 0,
+      "outlineEntries": 94,
+      "blankPages": [],
+      "outOfPageSpans": [],
+      "unembeddedFonts": [],
+      "selfContainedType3Fonts": 0,
+      "replacementCharacters": 0,
+      "figurePages": [
+        3,
+        4
+      ]
+    },
+    {
+      "file": "pdf/ar-ko-a4.pdf",
+      "sha256": "993a50a23d42f6644eec2ea701bfdc518d6e15c73fe4916d472a999e1c331627",
+      "bytes": 4968150,
+      "book": "ar",
+      "format": "a4",
+      "pages": 278,
+      "dimensionsPt": [
+        595.9199829101562,
+        842.8800048828125
+      ],
+      "checkedUnits": 1161,
+      "missingUnits": [],
+      "links": 353,
+      "internalLinks": 352,
+      "brokenInternalLinks": 0,
+      "outlineEntries": 36,
+      "blankPages": [],
+      "outOfPageSpans": [],
+      "unembeddedFonts": [],
+      "selfContainedType3Fonts": 74,
+      "replacementCharacters": 0,
+      "figurePages": [
+        3,
+        4,
+        37,
+        227,
+        248
+      ]
+    },
+    {
+      "file": "pdf/ar-ko-a5.pdf",
+      "sha256": "e7378991e4b6d12a68d0551b25a2546bdd7a20e268a2c1b919757e48a933895b",
+      "bytes": 5092052,
+      "book": "ar",
+      "format": "a5",
+      "pages": 448,
+      "dimensionsPt": [
+        420.0,
+        595.9199829101562
+      ],
+      "checkedUnits": 1161,
+      "missingUnits": [],
+      "links": 353,
+      "internalLinks": 352,
+      "brokenInternalLinks": 0,
+      "outlineEntries": 36,
+      "blankPages": [],
+      "outOfPageSpans": [],
+      "unembeddedFonts": [],
+      "selfContainedType3Fonts": 74,
+      "replacementCharacters": 0,
+      "figurePages": [
+        3,
+        4,
+        58,
+        369,
+        403
+      ]
+    }
+  ],
+  "downloadTests": "tests/test_pdf_downloads.py passed: all8 hub downloads, main reader A4/A5, filenames, exact hashes, mobile width",
+  "integrationTests": "tests/test_review_integration.py passed after PDF and guidance update",
+  "pageSizeCheck": "all pages match A4/A5 within Chromium point rounding tolerance 1.5pt",
+  "localFileUris": 0
+}

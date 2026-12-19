@@ -7,7 +7,6 @@
   },
   "preserved": [
     "orig/*.pdf",
-    "pdf/*.pdf",
     "editor.js",
     "editor.css",
     "translation-edits.json"
@@ -19,5 +18,12 @@
     "hv": 339,
     "vd": 1376,
     "ar": 1161
-  }
+  },
+  "pdfUpdate": {
+    "revision": "r4-pdf1",
+    "date": "2026-12-20",
+    "manifest": "pdf-release.json",
+    "contentChecks": 7134
+  },
+  "originalPdfIntegrationNote": "Translation PDFs were preserved at initial integration, replaced by r4-pdf1 in the later PDF update; originals remain unchanged."
 }

@@ -4,7 +4,7 @@
 
 [전체 검토·수정·통합배포 보고서](https://gigabgim59-sketch.github.io/mmmm/review/full-report.html)에는 책별 범위, 주요 교정, 판단 보류, 검증 결과와 85개 위치 부록을 정리했습니다.
 
-[검토 범위·읽기 경로](https://gigabgim59-sketch.github.io/mmmm/review/)에서 네 권의 최신 상태를 확인할 수 있습니다. 검토·수정85개 위치를 메인 서재와 독립 HTML에 반영했고, 기존 공개 교정도 보존했습니다. AR의1159개 본문·주석·색인과 복원 헌사, HV의 복원 색인, VD의 제공 선별10장 범위를 구별합니다. **A4·A5 PDF는 수정 전 판본**입니다.
+[검토 범위·읽기 경로](https://gigabgim59-sketch.github.io/mmmm/review/)에서 네 권의 최신 상태를 확인할 수 있습니다. 검토·수정85개 위치를 메인 서재와 독립 HTML에 반영했고, 기존 공개 교정도 보존했습니다. AR의1159개 본문·주석·색인과 복원 헌사, HV의 복원 색인, VD의 제공 선별10장 범위를 구별합니다. **A4·A5 PDF도 r4 개정판으로 갱신했습니다(2026-12-20).** [개정 PDF 8개 내려받기](https://gigabgim59-sketch.github.io/mmmm/pdf/)에서 판형과 쪽수를 확인할 수 있습니다.
 
 웹 메인·병렬 페이지는 같은 공개 교정을 읽습니다. 개인 편집·메모의 저장 키는 유지하며, 개인 수정이 있는 문단의 공개 기준본이 바뀌면 알립니다. 내려받은 개인 HTML은 오프라인에서도 수정문·메모를 담습니다. 독립 HTML은 이번 검토판의 고정본입니다.
 
@@ -25,7 +25,7 @@
 3. **수정 목록**에서 전후 문장을 확인하고 **검토 완료**를 선택합니다. 다시 고치면 검토 완료가 해제됩니다. 수정 취소, JSON 백업 및 다른 브라우저에서의 백업 가져오기도 지원합니다.
 4. **검토한 수정 공개 반영**에서 GitHub 토큰을 입력하고 반영합니다. 이 저장소만 선택한 fine-grained 토큰의 **Contents: Read and write** 권한이 필요합니다. 토큰은 저장하지 않으며 GitHub API로만 전송합니다. 쓰기 권한이 없는 독자는 임시 교정과 백업을 사용할 수 있습니다.
 
-공개 반영은 `translation-edits.json`을 GitHub의 `main` 브랜치에 커밋합니다. 다른 문단의 교정을 합치고, 같은 문단의 공개 번역이 먼저 바뀌면 충돌을 알립니다. 브랜치 보호 규칙이 직접 커밋을 금지하면 GitHub가 반영을 거부합니다. 배포 후 다른 독자의 메인 서재에도 적용됩니다. 별도 `translations/` HTML과 다운로드 PDF는 자동 갱신하지 않습니다.
+공개 반영은 `translation-edits.json`을 GitHub의 `main` 브랜치에 커밋합니다. 다른 문단의 교정을 합치고, 같은 문단의 공개 번역이 먼저 바뀌면 충돌을 알립니다. 브랜치 보호 규칙이 직접 커밋을 금지하면 GitHub가 반영을 거부합니다. 배포 후 다른 독자의 메인 서재에도 적용됩니다. 별도 `translations/` HTML과 다운로드 PDF는 향후 교정 때마다 자동 갱신하지 않습니다. 현재 PDF는 r4 개정판이며, 다음 제작에는 `python tools/build_review_pdfs.py`와 `python tools/verify_review_pdfs.py`를 사용합니다.
 
 임시 수정은 브라우저 데이터를 지우면 사라지므로 **전체 수정 백업**으로 보관하세요. 기존 밑줄은 인용문이 유일하게 남아 있으면 새 위치로 표시하며, 문장이 삭제되거나 위치가 모호하면 본문 표시를 생략합니다. 밑줄·메모 목록의 기존 인용과 메모는 유지됩니다. 『리얼리즘의 이율배반』의 쪽 단위 OCR은 정확한 문단 대조가 아니므로 원전 PDF도 확인하세요.
 
@@ -47,10 +47,10 @@
 
 | 책 | 번역 A5 | 번역 A4 | 원전 |
 | --- | --- | --- | --- |
-| 헤겔 변주 | [A5](pdf/hv-ko-a5.pdf) | [A4](pdf/hv-ko-a4.pdf) | [원전](orig/hv.pdf) |
-| 자본을 재현하기 | [A5](pdf/rc-ko-a5.pdf) | [A4](pdf/rc-ko-a4.pdf) | [원전](orig/rc.pdf) |
-| 변증법의 원자가 | [A5](pdf/vd-ko-a5.pdf) | [A4](pdf/vd-ko-a4.pdf) | [원전](orig/vd.pdf) |
-| 리얼리즘의 이율배반 | [A5](pdf/ar-ko-a5.pdf) | [A4](pdf/ar-ko-a4.pdf) | [원전 전체](orig/ar.pdf) |
+| 헤겔 변주 | [A5](pdf/hv-ko-a5.pdf?v=r4-pdf1) | [A4](pdf/hv-ko-a4.pdf?v=r4-pdf1) | [원전](orig/hv.pdf) |
+| 자본을 재현하기 | [A5](pdf/rc-ko-a5.pdf?v=r4-pdf1) | [A4](pdf/rc-ko-a4.pdf?v=r4-pdf1) | [원전](orig/rc.pdf) |
+| 변증법의 원자가 | [A5](pdf/vd-ko-a5.pdf?v=r4-pdf1) | [A4](pdf/vd-ko-a4.pdf?v=r4-pdf1) | [원전](orig/vd.pdf) |
+| 리얼리즘의 이율배반 | [A5](pdf/ar-ko-a5.pdf?v=r4-pdf1) | [A4](pdf/ar-ko-a4.pdf?v=r4-pdf1) | [원전 전체](orig/ar.pdf) |
 
 ## 완성본과 원문 대조
 

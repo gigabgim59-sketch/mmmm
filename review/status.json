@@ -19,7 +19,9 @@
       "units": 1159
     }
   },
-  "pdf": "A4·A5 PDF는 수정 전 판본",
+  "pdf": "A4·A5 PDF8개 r4 개정판 · 2026-12-20 제작",
   "reviewer": "모델 정독·원문 대조 및 모델 보조검토; 독립 전문가 감수 아님",
-  "alignment": "영어 원시OCR와 추정 문단 연결의 전수 교정은 아님"
+  "alignment": "영어 원시OCR와 추정 문단 연결의 전수 교정은 아님",
+  "pdfRevision": "r4-pdf1",
+  "pdfManifest": "pdf-release.json"
 }

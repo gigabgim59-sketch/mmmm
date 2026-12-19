@@ -1,7 +1,8 @@
 <!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>제임슨 네 권 · 전체 검토 보고서</title><style>body{max-width:72em;margin:auto;padding:24px;font:17px/1.85 system-ui;background:#f7f5ef;color:#24352e;overflow-wrap:anywhere}a{color:#365c46}h1{font-size:1.8em}h2{margin-top:2.1em}h3{margin-top:1.6em}table{display:block;overflow-x:auto;border-collapse:collapse;margin:20px 0;font-size:.9em}td,th{border:1px solid #c9cfc5;padding:10px;text-align:left;min-width:6em}code{font-size:.85em}li{margin:.4em 0}@media print{body{background:white;font-size:11pt}table{display:table;font-size:9pt}a{color:inherit}}</style></head><body><h1>제임슨 네 권 번역 검토·수정·서재 통합 전체 보고서</h1>
-<p>검토판 <strong>r4</strong> · 보고서 작성일 <strong>2026년 12월 19일</strong></p>
+<p>검토판 <strong>r4</strong> · 보고서 작성일 <strong>2026년 12월 19일</strong> · PDF 후속 갱신 <strong>2026-12-20</strong></p>
 <p>제공된 네 권의 번역에 대해 수록 범위의 원문 대조를 마치고, <strong>85개 고유 위치의 수정·복원 내용을 웹 서재·독립 HTML·개인 대조 파일에 반영했습니다.</strong> 『리얼리즘의 이율배반』은 종전 약 85%라는 진행 상태를 넘어 수록 본문·원주·색인의 대조를 마쳤습니다. 『변증법의 원자가』는 원저 전체가 아니라 제공된 선별 10장의 검토 완료입니다. 원서·해석에 관한 판단 보류는 남아 있습니다.</p>
 <p><a href="../">최신 서재</a> · <a href="../parallel/">원문·번역 개인 대조 파일</a> · <a href="./">검토 개요</a> · <a href="full-report.md">보고서 Markdown</a></p>
+<p><strong>PDF 후속 갱신:</strong> A4·A5 8개를 수정 내용을 반영한 r4 개정판으로 교체했습니다(2026-12-20). <a href="../pdf/">개정 PDF 내려받기</a> · <a href="pdf-update.md">제작·검증 보고서</a>. 아래 최초 통합 기록 가운데 PDF 상태도 현재 판본에 맞춰 갱신했습니다.</p>
 <h2>1. 검토 범위와 완료의 의미</h2>
 <table>
 <thead>
@@ -134,15 +135,15 @@
 </tr>
 <tr>
 <td>A4·A5 PDF</td>
-<td><strong>수정 전 판본 유지</strong>; 화면에 구판임을 표시</td>
+<td><strong>r4 개정판 8개</strong>; 2026-12-20 제작 시점 공개 교정을 반영한 고정판</td>
 </tr>
 </tbody>
 </table>
 <p>개인 수정이 있는 문단에서 공개 기준문이 달라지면 경고하고 이전 기준을 확인할 수 있습니다. ‘이 문단 원래 번역으로’를 선택하면 새 공개 기준으로 돌아갑니다. 온라인 공개 교정 로드가 실패할 때는 재시도 화면을 표시합니다. 서로 다른 장의 주석으로 이동하는 연결과 메인 서재의 주석 간 팝업 이동도 수정했습니다.</p>
-<p>원전 PDF 4개와 기존 번역 PDF 8개, 편집기 JS·CSS, 기존 공개 교정 파일은 그대로 보존했습니다. 향후 기준 데이터와 공개 교정을 병렬 파일·Markdown·ZIP으로 반영하는 경로는 <code>tools/sync_parallel.py</code>입니다. 독립 번역 HTML과 PDF까지 미래의 공개 교정이 자동 반영되는 구조는 아닙니다.</p>
+<p>최초 서재 통합에서는 원전 PDF 4개와 기존 번역 PDF 8개, 편집기 JS·CSS, 기존 공개 교정 파일을 보존했습니다. 이후 이번 PDF 후속 갱신에서 번역 PDF 8개를 개정판으로 교체했습니다. 원전 PDF와 편집기·기존 공개 교정은 유지했습니다. 향후 기준 데이터와 공개 교정을 병렬 파일·Markdown·ZIP으로 반영하는 경로는 <code>tools/sync_parallel.py</code>입니다. 독립 번역 HTML과 PDF까지 미래의 공개 교정이 자동 반영되는 구조는 아닙니다.</p>
 <h2>6. 검증 결과</h2>
 <h3>검토 패키지의 정적 검증</h3>
-<p>독립 HTML과 내장 본문 불일치 0건, 중복 식별자 0건, 끊긴 내부 앵커 0건, 원문 범위 초과 0건, 원래 콘텐츠 단위 삭제 0건을 확인했습니다. 원본 입력 20개와 원전·기존 번역 PDF의 해시가 유지됐고, 내장 JS 구문, 로컬 Markdown 링크 208개와 ZIP 무결성 검사를 통과했습니다.</p>
+<p>독립 HTML과 내장 본문 불일치 0건, 중복 식별자 0건, 끊긴 내부 앵커 0건, 원문 범위 초과 0건, 원래 콘텐츠 단위 삭제 0건을 확인했습니다. 원본 입력 20개와 원전·당시 기존 번역 PDF의 해시가 유지됐고, 내장 JS 구문, 로컬 Markdown 링크 208개와 ZIP 무결성 검사를 통과했습니다.</p>
 <h3>서재 통합 후 기능 검증</h3>
 <table>
 <thead>
@@ -176,18 +177,19 @@
 </tbody>
 </table>
 <p>GitHub 공개 반영의 기능 테스트는 <strong>모의 응답</strong>으로 수행했으며 테스트 번역을 실제로 게시하지 않았습니다. 실제 저장소 반영과 Pages 배포는 별도의 커밋·배포 결과로 확인했습니다. 초기 로컬 패키지 단계에는 브라우저 미검증이라는 기록이 있으나, 이후 통합 단계에서 위 기능 검증과 실제 사이트 점검을 추가했습니다.</p>
+<p>PDF 후속 갱신에서는 모든 기준 콘텐츠를 두 판형의 PDF와 대조해 7,134개 단위 검사를 수행했고, 누락·끊긴 내부 링크·빈 페이지·페이지 밖 텍스트가 발견되지 않았습니다. 8개 파일의 대표 페이지와 5개 도표의 A5 렌더링도 확인했습니다. <a href="pdf-release.json">개정 PDF 검증 기록</a>.</p>
 <p>검증 근거: <a href="integration-checks.json">통합 검사 기록</a>, 저장소의 <a href="https://github.com/gigabgim59-sketch/mmmm/tree/main/tests">테스트 코드</a>. 실제 배포 점검 원본은 로컬 <code>outputs/github_publish/live-checks.json</code>에 보관했습니다.</p>
 <h2>7. 배포와 보관</h2>
 <p>번역·기능 통합 기준 커밋은 <a href="https://github.com/gigabgim59-sketch/mmmm/commit/31ad88ac256ae1bfd35fc944d6680b7580725cd7">31ad88ac256ae1bfd35fc944d6680b7580725cd7</a>이며, 39개 파일의 변경을 포함합니다. 해당 <a href="https://github.com/gigabgim59-sketch/mmmm/actions/runs/50508023128">GitHub Pages 배포</a>가 성공했습니다. 이 보고서 추가는 r4를 설명하는 문서 보완이며 별도의 번역 r5를 뜻하지 않습니다.</p>
 <ul>
 <li>공개 기록: <a href="changes.json">수정 전후 JSON</a>, <a href="%EC%88%98%EC%A0%95%EA%B8%B0%EB%A1%9D.md">수정기록 MD</a>, <a href="status.json">책별 상태</a>, <a href="../parallel/README.md">개인 대조 파일 안내</a>.</li>
-<li>검토 패키지: 로컬 <code>outputs/mmmm_보고서반영_수정본/</code>, <code>outputs/mmmm_보고서반영_수정본_r4.zip</code>.</li>
+<li>PDF 개정 전 검토 패키지: 로컬 <code>outputs/mmmm_보고서반영_수정본/</code>, <code>outputs/mmmm_보고서반영_수정본_r4.zip</code>.</li>
 <li>배포 기록과 전체 보고서 사본: 로컬 <code>outputs/github_publish/</code>.</li>
 <li>제공 원본 폴더 <code>C:/Users/사용자/Downloads/mmmm-main/mmmm-main</code>은 보존했습니다.</li>
 </ul>
 <h2>8. 남은 범위와 한계</h2>
 <p>제공 번역의 대조 완료는 모든 해석·서지 질문의 해결을 뜻하지 않습니다. 독립 전문가 감수, 인용된 제3의 원전 전체 확인, 색인에 실린 모든 목적지의 역추적, 모든 페이지의 조판 점검은 수행하지 않았습니다. 영어 원시 OCR 자체와 자동 문단 연결을 전수 교정·인증한 것도 아닙니다. 특히 AR의 원시 OCR에는 오인식과 문단 경계 문제가 남을 수 있어 의심 구절은 원전 판면을 확인해야 합니다.</p>
-<p>최신 교정은 웹·HTML에서 읽을 수 있으며, <strong>수정 내용을 반영한 새 PDF는 제작하지 않았습니다.</strong> 『변증법의 원자가』의 제공되지 않은 9개 장도 이번 작업으로 번역됐다고 볼 수 없습니다. 이 두 범위와 남아 있는 해석 질문은 완료 결과와 함께 명시해 두었습니다.</p>
+<p>최신 교정은 웹·HTML과 <strong>수정 내용을 반영한 A4·A5 PDF 개정판 8개</strong>에서 읽을 수 있습니다. PDF는 제작 시점의 고정판입니다. 『변증법의 원자가』의 제공되지 않은 9개 장도 이번 작업으로 번역됐다고 볼 수 없습니다. 이 범위와 남아 있는 해석 질문은 완료 결과와 함께 명시해 두었습니다.</p>
 <h2>부록. 수정·복원 85개 위치</h2>
 <p>아래는 위치별 최초 기록과 최종 기록의 발췌입니다. 긴 문장은 줄였으며, 서식·원문 연결만 바뀐 경우 한국어 발췌가 같을 수 있습니다. 원문 연결·서식 등 전체 변경 내용과 중간 이력은 <a href="changes.json">102개 변경 사건의 원자료</a>에서 확인할 수 있습니다.</p>
 <table>

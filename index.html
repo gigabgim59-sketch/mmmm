@@ -909,8 +909,8 @@ function openAa(anchor) {
 function openDl(anchor) {
   const b = byId[S.book];
   const pop = h('div', { class: 'pop menu', role: 'menu' }, h('div', { class: 'h' }, `${b.ko} 번역본 PDF`),
-    h('button', { role: 'menuitem', onclick: () => download(`pdf/${b.id}-ko-a5.pdf`, `${b.ko}_A5.pdf`) }, icon('dl'), 'A5 책 판형 · 수정 전 PDF', h('small', {}, '148×210mm')),
-    h('button', { role: 'menuitem', onclick: () => download(`pdf/${b.id}-ko-a4.pdf`, `${b.ko}_A4.pdf`) }, icon('dl'), 'A4 판형 · 수정 전 PDF', h('small', {}, '210×297mm')));
+    h('button', { role: 'menuitem', onclick: () => download(`pdf/${b.id}-ko-a5.pdf?v=r4-pdf1`, `${b.ko}_r4개정_A5.pdf`) }, icon('dl'), 'A5 책 판형 · r4 개정 PDF', h('small', {}, '148×210mm')),
+    h('button', { role: 'menuitem', onclick: () => download(`pdf/${b.id}-ko-a4.pdf?v=r4-pdf1`, `${b.ko}_r4개정_A4.pdf`) }, icon('dl'), 'A4 판형 · r4 개정 PDF', h('small', {}, '210×297mm')));
   showPop(pop, anchor.getBoundingClientRect());
 }
 async function download(path, filename) {
